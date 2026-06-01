@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Trained models (generated - not tracked)
+models/*.joblib
+models/*.pkl
+models/*.h5
+models/backup_*/
+!models/.gitkeep
+
+# Generated results (not tracked)
+results/*.png
+results/*.jpg
+results/*.pdf
+results/*.html
+!results/.gitkeep
+
+# Logs
+logs/*.log
+*.log
+!logs/.gitkeep
+
+# Data buffer (runtime data)
+data/new_data_buffer.csv
+data/buffer/*.csv
+!data/buffer/.gitkeep
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+.dockerignore
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Claude Code
+.claude/
